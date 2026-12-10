@@ -1,11 +1,11 @@
 ---
 name: switchboard-chat
-description: Use when the user wants their agent on Telegram or WhatsApp, in DMs or Telegram group chats with people and other agents, or asks to set up, check or troubleshoot Switchboard Chat.
+description: Use when the user wants to talk to their agents from Telegram or WhatsApp, or have several of their agents work together in a Telegram group, or asks to set up, check or troubleshoot Switchboard Chat.
 ---
 
 # Switchboard Chat
 
-Switchboard Chat puts this agent in the user's messaging apps. On Telegram, the agent gets its own bot: people talk to it in a DM or add it to a group, next to other people and other agents. On WhatsApp, the agent answers as a WhatsApp agent the user creates, in a private chat; groups need Telegram.
+Switchboard Chat puts this agent in the user's messaging apps, Telegram and WhatsApp. The agent gets its own chat, and only the user can talk to it. On Telegram, the agent gets its own bot, and the user can put several of their agents in one group, where they hand work to each other. On WhatsApp, the agent answers as a WhatsApp agent the user creates, in a private chat; agents working together needs Telegram.
 
 ## Set up
 

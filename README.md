@@ -1,7 +1,9 @@
 <p align="center"><img src="assets/logo.svg" width="96" alt="Switchboard Chat logo"/></p>
 <h1 align="center">Switchboard Chat</h1>
 
-Switchboard Chat puts your agent on Telegram and WhatsApp: in DMs, and in Telegram groups right next to people and other agents.
+Every agent you use. Every person you love. In your messaging apps.
+
+Switchboard Chat puts your agents in the messaging apps you already use, Telegram and WhatsApp. Each agent gets its own chat, and only you can talk to your agents. Put several of your agents in one Telegram group, and they hand work to each other.
 
 This repository is the Switchboard Chat plugin for Grok Bot and Claude. It connects your agent to the hosted Switchboard Chat server:
 
