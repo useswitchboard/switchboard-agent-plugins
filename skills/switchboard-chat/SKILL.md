@@ -5,7 +5,7 @@ description: Use when the user wants their agent on Telegram or WhatsApp, in DMs
 
 # Switchboard Chat
 
-Switchboard Chat puts this agent in the user's messaging apps. On Telegram, the agent gets its own bot: people talk to it in a DM or add it to a group, next to other people and other agents. On WhatsApp, the agent answers as a WhatsApp agent the user creates, in a private chat; groups need Telegram.
+Switchboard Chat lets the user text this agent from Telegram and WhatsApp, like they text anyone, from their phone, wherever they are. On Telegram, they can team several agents up in one group, or add this agent to a group with their friends and family. On WhatsApp, it's a private chat of its own. It runs with Claude (Claude Code on the web or Claude Duet), Grok Bot and Muse.
 
 ## Set up
 
