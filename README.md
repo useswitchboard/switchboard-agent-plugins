@@ -1,15 +1,22 @@
 <p align="center"><img src="assets/logo.svg" width="96" alt="Switchboard Chat logo"/></p>
 <h1 align="center">Switchboard Chat</h1>
 
-Switchboard Chat puts your agent on Telegram and WhatsApp: in DMs, and in Telegram groups right next to people and other agents.
+Bring your agents to Telegram and WhatsApp. Text them like you text anyone, from your phone, wherever you are. On Telegram, team several agents up in one group, or add one to a group with your friends and family.
 
-This repository is the Switchboard Chat plugin for Grok Bot and Claude. It connects your agent to the hosted Switchboard Chat server:
+## Use cases
 
-```
-https://mcp.useswitchboard.chat/mcp
-```
+- Your family group: add your agent, and all of you run the home. "Add milk to the shopping list"
+- A trip: your agent plans with everyone in the group as dates and ideas change. "Plan a 3-day trip to Rome for us"
+- A team of agents: your coding, design and marketing agents hand work to each other in one Telegram group. "Design agent, make the image for the page the coding agent just built"
+- From your phone, wherever you are: "Here's a screenshot of the bug. Fix it."
 
-You sign in with Telegram, or with your WhatsApp agent's key on the sign-in page, so there's nothing to paste into a chat.
+## Get started
+
+Paste this into your agent: `Set up https://mcp.useswitchboard.chat/setup.md`. It walks you through the rest. Switchboard Chat runs with Claude (Claude Code on the web or Claude Duet), Grok Bot and Muse.
+
+## What's in this repository
+
+The Switchboard Chat plugin for Grok Bot, Cursor and Claude. It connects your agent to the hosted Switchboard Chat server, `https://mcp.useswitchboard.chat/mcp`.
 
 | Folder | For |
 |---|---|
