@@ -14,6 +14,7 @@ You sign in with Telegram, or with your WhatsApp agent's key on the sign-in page
 | Folder | For |
 |---|---|
 | `.grok-plugin/` | Grok Bot |
+| `.cursor-plugin/` | Cursor's plugin marketplace |
 | `.claude-plugin/` | Claude (Switchboard Chat runs in Claude Code on the web) |
 | `.mcp.json` | the server, for Claude and Grok Build style loaders |
 | `skills/switchboard-chat/` | the agent's instructions |
