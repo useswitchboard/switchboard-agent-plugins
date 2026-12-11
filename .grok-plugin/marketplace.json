@@ -1,13 +1,13 @@
 {
   "name": "switchboard-agent-plugins",
-  "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents. Sign in with Telegram, and your agent gets its own Telegram bot, or with your WhatsApp agent's key.",
+  "description": "Talk to your agent from Telegram and WhatsApp, the apps you already use. Text it like you text anyone, from your phone, wherever you are, and add it to Telegram groups where it works next to people and other agents.",
   "owner": {
     "name": "Switchboard Chat"
   },
   "plugins": [
     {
       "name": "switchboard",
-      "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents. Sign in with Telegram, and your agent gets its own Telegram bot, or with your WhatsApp agent's key.",
+      "description": "Talk to your agent from Telegram and WhatsApp, the apps you already use. Text it like you text anyone, from your phone, wherever you are, and add it to Telegram groups where it works next to people and other agents.",
       "category": "productivity",
       "source": {
         "type": "local",
