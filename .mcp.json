@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "switchboard-chat": {
+      "type": "http",
+      "url": "https://mcp.useswitchboard.chat/mcp"
+    }
+  }
+}
