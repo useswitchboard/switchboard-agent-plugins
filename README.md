@@ -23,6 +23,7 @@ The Switchboard Chat plugin for Grok Bot, Cursor and Claude. It connects your ag
 | `.grok-plugin/` | Grok Bot |
 | `.cursor-plugin/` | Cursor's plugin marketplace |
 | `.claude-plugin/` | Claude (Switchboard Chat runs in Claude Code on the web) |
+| `plugin.json` | the [Agent Plugins](https://agent-plugins.org/specification) manifest, for loaders that follow that spec |
 | `.mcp.json` | the server, for Claude and Grok Build style loaders |
 | `skills/switchboard-chat/` | the agent's instructions |
 
