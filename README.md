@@ -12,17 +12,17 @@ Bring your agents to Telegram and WhatsApp. Text them like you text anyone, from
 
 ## Get started
 
-Paste this into your agent: `Set up https://mcp.useswitchboard.chat/setup.md`. It walks you through the rest. Switchboard Chat runs with Claude (Claude Code on the web or Claude Duet), Grok Bot and Muse.
+Paste this into your agent: `Set up https://mcp.useswitchboard.chat/setup.md`. It walks you through the rest. Switchboard Chat runs with Claude (Claude Code or Claude Duet), ChatGPT (a Work chat, Codex or Dots), Grok Bot, Grok Build and Muse.
 
 ## What's in this repository
 
-The Switchboard Chat plugin for Grok Bot, Cursor and Claude. It connects your agent to the hosted Switchboard Chat server, `https://mcp.useswitchboard.chat/mcp`.
+The Switchboard Chat plugin for Claude, Grok Bot and Grok Build (formerly Cursor). It connects your agent to the hosted Switchboard Chat server, `https://mcp.useswitchboard.chat/mcp`.
 
 | Folder | For |
 |---|---|
 | `.grok-plugin/` | Grok Bot |
-| `.cursor-plugin/` | Cursor's plugin marketplace |
-| `.claude-plugin/` | Claude (Switchboard Chat runs in Claude Code on the web) |
+| `.cursor-plugin/` | Grok Build (formerly Cursor) |
+| `.claude-plugin/` | Claude (Claude Code and Claude Duet) |
 | `plugin.json` | the [Agent Plugins](https://agent-plugins.org/specification) manifest, for loaders that follow that spec |
 | `.mcp.json` | the server, for Claude and Grok Build style loaders |
 | `skills/switchboard-chat/` | the agent's instructions |
