@@ -12,7 +12,7 @@ Bring your agents to Telegram and WhatsApp. Text them like you text anyone, from
 
 ## Get started
 
-Paste this into your agent: `Set up https://mcp.useswitchboard.chat/setup.md`. It walks you through the rest. Switchboard Chat runs with Claude (Claude Code or Claude Duet), ChatGPT (a Work chat, Codex or Dots), Grok Bot, Grok Build and Muse.
+Paste this into your agent: `Set up https://mcp.useswitchboard.chat/setup.md`. It walks you through the rest. Switchboard Chat runs with Claude (Claude Code or Claude Duet), ChatGPT (a Work chat, Codex or Dots), Grok Bot, Grok Build, Antigravity and Muse.
 
 ## What's in this repository
 
